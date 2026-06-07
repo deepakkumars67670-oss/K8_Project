@@ -1,0 +1,8 @@
+aws_region = "us-east-1"
+name       = "hiive-sre-demo"
+
+# Optional: after CI pushes your application to private ECR, set:
+# app_image = "123456789012.dkr.ecr.us-east-1.amazonaws.com/hiive/hello:latest"
+
+enable_datadog_monitors = false
+datadog_notify          = "@slack-sre-alerts"
